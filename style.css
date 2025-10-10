@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
 
 body {
-    background: gainsboro
+    background: rgba(140, 137, 152, 0.471)
 }
 
 * {
@@ -11,3 +11,35 @@ body {
 #page-title, p {
     text-align: center
 }
+
+h2 {
+    background: rgb(139, 139, 186);
+    width: 100px;
+    font-size:25px;
+    font-weight:600
+}
+
+img {
+    width: 100px;
+}
+
+.lists {
+    background: rgb(139, 139, 186);
+    width: 300px;
+    padding: 4px;
+    border: 6px solid black;
+    border-radius: 25px;
+    font-weight: 900;
+    margin:10px
+}
+
+li {
+    border-bottom: 3px solid black;
+}
+
+/*
+* {
+    border: 2px
+    solid red
+}
+*/
